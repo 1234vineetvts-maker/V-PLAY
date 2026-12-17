@@ -1,0 +1,6 @@
+{
+  "name": "V-PLAY",
+  "description": "Sleek modern local and streaming video player supporting MP4, MKV, WebM, HLS, DASH, and RTSP with custom gesture controls and track switching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
